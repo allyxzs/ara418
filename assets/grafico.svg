@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+<rect width="880" height="420" fill="#f3ead8"/>
+<text x="70" y="44" font-family="Georgia, serif" font-size="24" fill="#2e2a23">ARA 418 — Sino · tarefas por hora do dia</text>
+<text x="70" y="68" font-family="Georgia, serif" font-size="14" fill="#6b6252">exemplo embutido · referência 2026-01-05 00:00 · 8 tarefas agendadas · 5 no minuto 0</text>
+<line x1="70" y1="340.0" x2="850" y2="340.0" stroke="#d8cbb0" stroke-width="1"/>
+<text x="60" y="344.0" text-anchor="end" font-family="monospace" font-size="12" fill="#6b6252">0</text>
+<line x1="70" y1="277.5" x2="850" y2="277.5" stroke="#d8cbb0" stroke-width="1"/>
+<text x="60" y="281.5" text-anchor="end" font-family="monospace" font-size="12" fill="#6b6252">1</text>
+<line x1="70" y1="215.0" x2="850" y2="215.0" stroke="#d8cbb0" stroke-width="1"/>
+<text x="60" y="219.0" text-anchor="end" font-family="monospace" font-size="12" fill="#6b6252">2</text>
+<line x1="70" y1="152.5" x2="850" y2="152.5" stroke="#d8cbb0" stroke-width="1"/>
+<text x="60" y="156.5" text-anchor="end" font-family="monospace" font-size="12" fill="#6b6252">3</text>
+<line x1="70" y1="90.0" x2="850" y2="90.0" stroke="#d8cbb0" stroke-width="1"/>
+<text x="60" y="94.0" text-anchor="end" font-family="monospace" font-size="12" fill="#6b6252">4</text>
+<rect x="73.0" y="152.5" width="26.5" height="187.5" fill="#a96f2c"/>
+<text x="86.2" y="146.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">3</text>
+<text x="86.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">00</text>
+<rect x="105.5" y="277.5" width="26.5" height="62.5" fill="#a96f2c"/>
+<text x="118.8" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="118.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">01</text>
+<rect x="138.0" y="90.0" width="26.5" height="250.0" fill="#a96f2c"/>
+<text x="151.2" y="84.0" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">4</text>
+<text x="151.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">02</text>
+<rect x="170.5" y="277.5" width="26.5" height="62.5" fill="#a96f2c"/>
+<text x="183.8" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="183.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">03</text>
+<rect x="203.0" y="215.0" width="26.5" height="125.0" fill="#3f6b5c"/>
+<text x="216.2" y="209.0" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">2</text>
+<text x="216.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">04</text>
+<rect x="235.5" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="248.8" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="248.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">05</text>
+<rect x="268.0" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="281.2" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="281.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">06</text>
+<rect x="300.5" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="313.8" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="313.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">07</text>
+<rect x="333.0" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="346.2" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="346.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">08</text>
+<rect x="365.5" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="378.8" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="378.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">09</text>
+<rect x="398.0" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="411.2" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="411.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">10</text>
+<rect x="430.5" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="443.8" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="443.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">11</text>
+<rect x="463.0" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="476.2" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="476.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">12</text>
+<rect x="495.5" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="508.8" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="508.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">13</text>
+<rect x="528.0" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="541.2" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="541.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">14</text>
+<rect x="560.5" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="573.8" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="573.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">15</text>
+<rect x="593.0" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="606.2" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="606.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">16</text>
+<rect x="625.5" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="638.8" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="638.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">17</text>
+<rect x="658.0" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="671.2" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="671.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">18</text>
+<rect x="690.5" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="703.8" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="703.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">19</text>
+<rect x="723.0" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="736.2" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="736.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">20</text>
+<rect x="755.5" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="768.8" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="768.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">21</text>
+<rect x="788.0" y="277.5" width="26.5" height="62.5" fill="#3f6b5c"/>
+<text x="801.2" y="271.5" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">1</text>
+<text x="801.2" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">22</text>
+<rect x="820.5" y="215.0" width="26.5" height="125.0" fill="#3f6b5c"/>
+<text x="833.8" y="209.0" text-anchor="middle" font-family="monospace" font-size="12" fill="#2e2a23">2</text>
+<text x="833.8" y="362" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b6252">23</text>
+<line x1="70" y1="340" x2="850" y2="340" stroke="#2e2a23" stroke-width="2"/>
+<text x="70" y="392" font-family="Georgia, serif" font-size="13" fill="#6b6252">bronze: madrugada 00h–03h (janela de transição de horário de verão) · verde: resto do dia</text>
+</svg>
